@@ -12,7 +12,7 @@
 
 ---
 
-# Advanced JSON Studio v2027.0.1
+# Advanced JSON Studio v2027.1.1
 
 The Intelligent JSON Workspace for IntelliJ
 
@@ -27,7 +27,7 @@ JMESPath</kbd> <kbd>Autocomplete</kbd>
 <kbd>JWT-Decode</kbd> <kbd>JWT-Verify</kbd> <kbd>YAML</kbd> <kbd>XML</kbd> <kbd>TOML</kbd> <kbd>Properties</kbd> <kbd>
 CBOR</kbd> <kbd>BSON</kbd> <kbd>Export</kbd>
 <kbd>Schema-Inference</kbd> <kbd>Minifier</kbd> <kbd>Sorting</kbd> <kbd>Stats-Bar</kbd> <kbd>Diff-Checker</kbd> <kbd>
-Mock-Data</kbd> <kbd>AI-Repair</kbd> <kbd>Dart</kbd> <kbd>Kotlin</kbd> <kbd>Cloud-CodeGen</kbd> <kbd>
+Mock-Data</kbd> <kbd>Repair</kbd> <kbd>Dart</kbd> <kbd>Kotlin</kbd> <kbd>Cloud-CodeGen</kbd> <kbd>
 Tip-of-the-Day</kbd> <kbd>Schema-Validator</kbd> <kbd>CSV-Table</kbd> <kbd>Flatten</kbd> <kbd>Unflatten</kbd> <kbd>Base64-Decode</kbd> <kbd>Rich-Pretty-Print</kbd> <kbd>Code-to-JSON</kbd> <kbd>GraphQL-Formatter</kbd> <kbd>GraphQL-Introspection</kbd> <kbd>GraphQL-Query-Runner</kbd> <kbd>New-Look</kbd> <kbd>Tool-Search</kbd> <kbd>Large-Files</kbd> <kbd>NDJSON</kbd> <kbd>AI-Assistant-Tools (MCP)</kbd> <kbd>AJS-Chip</kbd> <kbd>Open-in-Web</kbd>
 
 > ## Important Update: Advanced JSON Studio is moving to a Freemium Model
@@ -65,6 +65,39 @@ Tip-of-the-Day</kbd> <kbd>Schema-Validator</kbd> <kbd>CSV-Table</kbd> <kbd>Flatt
 > community.
 >
 > _— Godwin_
+
+## 🚀 What's New in v2027.1.1
+
+- **Removed**: AI repair. Repair now always runs on your computer, and works offline
+- Bug fixes
+
+## 🚀 What's New in v2027.1.0
+
+- **Large files use less memory**: branches you close in the tree give theirs back when it is needed, and open again on a click
+- **Long lists go on**: "Show the next 10,000" replaces the end at 10,000 rows, without reading from the start
+- **`ajs open orders.json --view graph`** in a terminal shows the file here. The link it uses carries a one-time code, never the file's name
+- **Fixed long numbers**: JMESPath now tells ids of 17 digits and more apart, jq says so when it can't, and decimals with many digits are no longer rounded
+- **Fixed conversions**: XML is always one valid document, Properties keep empty lists and objects, TOML says when it leaves out a null, and a schema fits all items of a list, not only the first
+- **Fixed**: a view chosen by an AI assistant, such as a graph, now opens in the new document instead of changing the one before it
+- **Fixed**: the free 7-day trial from JetBrains now unlocks every Pro feature. Before, the plugin did not recognise it
+- **Settings → License** shows what Pro gives, the free trial, and the prices
+- **Fixed**: with a paid licence, Settings → License lets you remove your key or enter another one, which frees the seat of the old key
+- **Changed**: a reminder about Pro and reviews for free users, every three days. It replaces the daily one, and stays until you answer or close it
+
+## 🚀 What's New in v2027.0.2
+
+- **Smart next step**: the chip that suits your JSON is highlighted, such as a table for a list or a graph for nested data. Worked out on your computer; it learns from what you click
+- **AI assistants (MCP)**: new tools to format and repair, convert (YAML, XML, CSV, TOML, properties) and turn code into JSON; `json_studio_open` can show JSON straight away as a graph, table, tree or schema
+- **Changed**: AI assistant tools now share one daily free allowance instead of using each feature's own. Opening JSON, reading your tab and inspecting a file stay free; Pro has no limit
+- **New app, `ajs`**: the same JSON tools in your terminal and for Claude Code, Codex and Gemini CLI, with no IDE open: advancedjsonstudio.com/cli
+- **A skill for Claude Code, Codex and Gemini CLI**: one instruction file that tells them when to use the JSON tools. The plugin offers it now and then until you add it or say no; it is also in the Tools menu
+- **4 seats instead of 3** in the larger plan and in Lifetime, at the same price
+- **Better tips of the day**: 10 instead of 32, only the most useful tools, such as large files, AI assistants (MCP) and the API client
+- **Slim messages**: small news from us shows as one slim line you can close for good, instead of a balloon; its button can open the tool it is about
+- **Links that open a tool**: `jetbrains://idea/json-studio/open?tool=large-file` (through JetBrains Toolbox). A link can only open a tool; it never carries your data
+- **Fixed**: the folder button opens large files in the large-file viewer instead of doing nothing
+- **Fixed**: Unflatten rebuilds lists, and Flatten keeps empty objects and lists
+- **Fixed**: errors when opening GraphQL or Compare from the tool list
 
 ## 🚀 What's New in v2027.0.1
 
@@ -105,8 +138,8 @@ Tip-of-the-Day</kbd> <kbd>Schema-Validator</kbd> <kbd>CSV-Table</kbd> <kbd>Flatt
 - They can open JSON for you, read your current tab, explore files of any size, query, diff and infer schemas
 
 **🎁 Free Tier**
-- Basic conversions (Base64, Flatten, Properties, YAML, XML, JWT, Save) and Rich Pretty Print are **free**
-- Most other tools have a **generous daily allowance**; the premium tools (Large File Streaming, Diff ignore-order and load-from-file, Cloud Code Gen, HTTP Client, GraphQL) have a few free uses a day
+- Formatting, repair, the tree, Base64, Flatten, Properties, JWT, Save and Rich Pretty Print are **free**
+- Conversions and data tools (YAML, XML, TOML, CSV, Query, Diff, Schema, Graph) have a **few free uses a day**, and so do the premium tools (Large File Streaming, Diff ignore-order and load-from-file, Cloud Code Gen, HTTP Client, GraphQL); the other tools have a generous daily allowance
 
 ---
 
@@ -145,7 +178,7 @@ Tip-of-the-Day</kbd> <kbd>Schema-Validator</kbd> <kbd>CSV-Table</kbd> <kbd>Flatt
 
 ## 💳 Polar Direct Purchase
 
-- Buy a Pro licence directly via **Polar** — a cheaper alternative to the JetBrains Marketplace
+- Buy a Pro licence directly via **Polar** — one key for IntelliJ, VS Code, the web app and the terminal, with 4 seats or Lifetime if you like
 - Access the purchase link and licence activation from the new **Licence tab** in the Settings dialog
 
 ---
@@ -200,7 +233,7 @@ Tip-of-the-Day</kbd> <kbd>Schema-Validator</kbd> <kbd>CSV-Table</kbd> <kbd>Flatt
 ## 🔒 Privacy Mode — Now Persistent
 
 - Privacy Mode preference is now **saved across IDE restarts** — enable it once and it stays on
-- Control it from **Settings → Privacy & Data** tab alongside Analytics and AI Repair toggles
+- Control it from the **Settings → Privacy & Data** tab
 - Settings dialog redesigned with three tabs: **General**, **Rich Editor**, **Privacy & Data**
 
 ## 🎨 Icon Refresh
@@ -263,7 +296,7 @@ Tip-of-the-Day</kbd> <kbd>Schema-Validator</kbd> <kbd>CSV-Table</kbd> <kbd>Flatt
 
 - Toggle the **Privacy Mode** shield icon next to the detected format label to block all cloud calls
 - A green animated border strokes clockwise around the parser as visual confirmation
-- **AI repair** and **cloud code generation** are blocked; local heuristic repair still runs fully offline
+- **Cloud code generation**, GraphQL requests and our own servers are blocked; repair always runs on your computer
 - Your preference is **saved across restarts** — enable it once and it stays on
 - Also configurable from **Settings → Privacy & Data**
 
@@ -286,8 +319,7 @@ Stop wrestling with malformed data. Elevate your development workflow with these
 ## 🧠 Intelligent Parsing & Repair
 
 * **Live Auto-parse**: Results update instantly as you type—no "Process" button required.
-* **AI-Powered Repair**: Automatically fix malformed JSON using built-in heuristics or AI strategies (can be disabled in
-  settings If you need privacy).
+* **Repair**: Automatically fix malformed JSON, on your computer.
 * **Multi-Format Support**: Seamlessly handle JSON5, JSON, YAML, XML, and TOML in a single unified interface.
 
 ## 🔄 Instant Conversions
@@ -320,84 +352,38 @@ the JetBrains Marketplace!
 ## Features
 
 <!-- Plugin description -->
-**Advanced JSON Studio: The Intelligent JSON Workspace**
+**Open, repair, search, compare and convert JSON without leaving your IDE.** From one broken API response to a file of several GB.
 
-Stop wrestling with malformed data. Elevate your development workflow with the most powerful JSON toolkit for the
-IntelliJ Platform.
-**Advanced JSON Studio** isn’t just a formatter—it’s a complete engineering environment designed to handle everything
-from massive API responses to broken configuration files. It’s the last JSON tool you’ll ever need.
+**Try every Pro feature free for 7 days.** Formatting, validation, repair and the tree view stay free.
 
-**New in 2027.0.1**
+**What people use it for**
 
-- **A new look**: one searchable tool list (⌘⇧T / Ctrl+Shift+T), a rail of tool groups, and tools that open right in the panel. Switch back any time.
-- **Large files & NDJSON**: open JSON files of hundreds of MB or several GB instantly, with a live tree and a record list.
-- **AI assistant tools (MCP)**: Claude, Cursor, Junie and other assistants connected to the IDE can open, query, diff and explore your JSON.
-- **AJS chip**: JSON in Run/Debug consoles, Logcat, your code and the debugger is spotted and opens in one click.
+- **Open huge JSON files**: hundreds of MB or several GB, NDJSON too. The first rows show right away and the tree fills in as the file is read, without loading it all into memory.
+- **Repair broken JSON**: missing quotes and brackets, trailing commas and comments. Repair works offline.
+- **Open JSON from where you already see it**: click the small **AJS** chip in Run and Debug consoles, Logcat and your code, or choose **Open in AJS** on a variable in the debugger.
+- **Give your AI assistant JSON tools**: Claude, Cursor, Junie and others connected to the IDE (MCP) can search, query, compare and repair JSON, including files too large to paste into a chat.
+- **Compare by meaning**: a side-by-side diff that can ignore the order of keys and arrays.
 
-1. **Auto-parse** as you type — results update instantly without pressing a button.
-2. Support converting JSON5, JSON, YAML, XML, TOML, Properties, JWT, CBOR and BSON in a single unified interface.
-3. Present JSON in a clean, readable format with automated pretty printing.
-4. Validate JSON for accuracy and integrity with ease.
-5. **Load local JSON** files effortlessly with a dedicated sidebar button.
-6. **Retrieve JSON from web** sources quickly — supports custom headers and POST body too.
-7. Work across **multiple tabs** — each session is isolated, close and rename tabs individually.
-8. Navigate JSON structures effortlessly using an intuitive **Tree View** with live search.
-9. Visualize complex JSON structures as interactive **graphs**. Expand the view to explore large datasets with ease.
-10. Query JSON using **JSONPath** and **JMESPath** expressions with live autocomplete.
-11. Convert **JSON to YAML** instantly.
-12. Convert **JSON to XML** instantly.
-13. Convert **JSON to TOML** instantly — arrays of objects use correct `[[table]]` syntax.
-14. Convert **JSON to .properties** instantly.
-15. Convert **JSON to CBOR** instantly.
-16. Convert **JSON to BSON** instantly.
-17. Infer a **JSON Schema** from your JSON structure automatically.
-18. **Decode and verify JWT tokens** — supports HMAC (HS256/384/512), RSA and ECDSA signatures.
-19. **Minify/Uglify JSON** to a single line with one click.
-20. **Custom indentation** size (1–8 spaces) and alphabetical key sorting.
-21. View **live statistics** — key count, depth, object/array counts, and file size.
-22. **Compare two JSON documents** side-by-side with structural diff highlighting.
-23. **Generate realistic dummy JSON** for testing — choose structure, depth, and size.
-24. **Repair malformed JSON** automatically using built-in and AI-powered strategies (can be disabled in settings).
-25. **Generate code from JSON** powered by the acclaimed **Quicktype** engine — supports 12 languages: TypeScript,
-    JavaScript, TypeScript + Zod, Python, Java, Kotlin, Swift, Go, C#, Rust, Ruby, and Dart. Output is written directly
-    into your project directory.
-26. **Open parser as a full editor tab** — pop the tool window into the main editor area for more screen space.
-27. **Tip of the day** — discover features with in-app tips; dismiss, navigate or disable anytime.
-28. Your JSON input is automatically **saved locally** and restored on restart — no cloud sync, fully private.
-29. **Localization** — the entire UI is available in Japanese, Korean, and Chinese (Simplified), following your IDE
-    locale automatically.
-30. **JSON Schema Validator** — validate your JSON against any JSON Schema; save, edit and delete named schemas; view
-    errors in a list or as live annotations in the Pretty tab.
-31. **CSV Table View** — convert any JSON array to a sortable table; download as `.csv` with one click.
-32. **Base64 auto-detection** — paste a Base64-encoded JSON string and it is decoded and parsed automatically; a
-    **Base64 Encode** tab encodes the current JSON to a Base64 string.
-33. **Flatten / Unflatten** — expand nested JSON into dot-notation flat pairs, or rebuild nested structure from flat keys.
-34. **Rich Pretty Print** — live gutter decorations (color swatches, image thumbnails, clock/calendar/link/UUID icons)
-    and inline inlay hints (timestamps, sizes, durations, large numbers) in the Pretty tab. All individually toggleable.
-35. **Code → JSON** — convert Python dicts/lists/tuples, JavaScript objects/arrays, and TypeScript exports directly to
-    JSON. Handles `interface`/`type` declaration stripping, template literals, `undefined → null`,
-    `NaN`/`Infinity → null`, trailing commas, and comments. Auto-converts as you type.
-36. **GraphQL Formatter** — format and validate GraphQL SDL, queries (with variables, aliases, fragments), mutations,
-    subscriptions, and all SDL types via graphql-java. Auto-formats as you type.
-37. **GraphQL Introspection** — connect to any live GraphQL endpoint and fetch the full schema; browse types, fields, arguments, enums, interfaces, and directives.
-38. **GraphQL Query Runner** — write and execute GraphQL queries with variables against a connected endpoint; results load directly into the JSON tooling pipeline.
-39. **A New Look** — a slim header, a rail of tool groups and one **searchable tool list** (⌘⇧T / Ctrl+Shift+T);
-    Compare, API client and Mock data open right in the panel; next steps after each result; a tool sidebar when the
-    tool window is wide. Switch back to the classic layout in Settings → General.
-40. **Large File & NDJSON Streaming** — open JSON files of hundreds of MB or several GB instantly without loading them
-    into memory; a tree that fills in as the file is read, a Pretty preview, and a growing record list for NDJSON and
-    top-level arrays (click a record to open it). Big HTTP responses stream to disk and open in the viewer.
-41. **AI Assistant Tools (MCP)** — on IDE 2025.2+, AI assistants connected to the IDE (Claude, Cursor, Junie and others)
-    can open JSON in Advanced JSON Studio, read your current tab, page through and search files of any size, run jq,
-    JSONPath and JMESPath queries, compare documents and infer schemas.
-42. **AJS Chip** — JSON printed to Run/Debug consoles and Android Studio's Logcat (one line or pretty-printed) and JSON
-    strings in your code get a small **AJS** chip; click it to open the JSON. In the debugger, **Open in AJS** turns a
-    variable, object, list or map into JSON.
-43. **Smarter Diff** — compare JSON by meaning with **ignore key & array order**; load either side from a file or URL.
-44. **Open in Web** — open the current tool on the Advanced JSON Studio web app from the header (only the page, never
-    your data).
-45. **Seasonal touches** — a holiday greeting and a small symbol on the logo on big days; turn them or the animation off
-    in Settings → General.
+**Everything in one tool window**
+
+- **View**: pretty print, tree with live search, graph, CSV table, statistics, colour and date hints
+- **Query**: JSONPath and JMESPath, with autocomplete
+- **Convert**: JSON, JSON5, YAML, XML, TOML, Properties, CSV, CBOR, BSON and Base64; Python, JavaScript and TypeScript objects to JSON
+- **Generate code**: TypeScript, Zod, JavaScript, Kotlin, Java, Python, Go, C#, Rust, Swift, Dart and Ruby
+- **JSON Schema**: create one from your data, and validate against it
+- **APIs**: HTTP client, cURL, GraphQL queries and schema browser
+- **More**: JWT decode and verify, flatten and unflatten, minify, sort keys, mock data
+
+**Private by design**: your JSON is read on your computer. Cloud code generation is optional and sends only field names and types; **Privacy Mode** switches it off. [What the plugin sends](https://advancedjsonstudio.com/privacy/).
+
+**Free and Pro**
+
+- **Free**: formatting, validation, repair, tree view, JWT and Base64, and a free daily allowance of most other tools.
+- **Pro**: no daily limits, monthly or yearly. The 7-day trial starts in the plugin under **Settings → License**.
+
+Works in IntelliJ IDEA, Android Studio, WebStorm, PyCharm, GoLand, PhpStorm, Rider and other JetBrains IDEs, version 2025.2 or newer. In English, Japanese, Korean and Chinese.
+
+[Website and guides](https://advancedjsonstudio.com) · [Report a problem](https://github.com/godwinjk/Json_Parser/issues)
 
 <!-- Plugin description end -->
 
@@ -409,7 +395,7 @@ from massive API responses to broken configuration files. It’s the last JSON t
 - [x] Load JSON from local (dedicated sidebar button)
 - [x] Retrieve JSON from web — GET/POST with custom headers
 - [x] JSON data persistence (saved locally, restored on restart)
-- [x] **Privacy Mode** — persistent privacy toggle; blocks AI repair and cloud code generation; animated green border indicator; preference saved across restarts
+- [x] **Privacy Mode** — persistent privacy toggle; blocks cloud code generation, GraphQL requests and our own servers; animated green border indicator; preference saved across restarts
 - [x] Multiple tabs with per-tab close button (last tab protected)
 - [x] Rename tabs by double-clicking (2–30 character validation)
 - [x] Open parser as a full editor tab (pop-out from tool window)
@@ -430,7 +416,7 @@ from massive API responses to broken configuration files. It’s the last JSON t
 - [x] Live statistics bar (keys, depth, objects, arrays, nulls, size)
 - [x] Side-by-side JSON diff checker
 - [x] Generate dummy/fake JSON data
-- [x] AI-powered JSON repair
+- [x] JSON repair, on your computer
 - [x] Cloud-based code generation powered by **Quicktype** — TypeScript, JavaScript, TypeScript + Zod, Python, Java, Kotlin, Swift, Go, C#, Rust, Ruby, Dart (blocked in Privacy Mode)
 - [x] HTTP Client with GET, POST, PUT, PATCH, DELETE — plus a cURL tab (safe, shell-free curl parsing)
 - [x] Tip of the day — in-app feature discovery bubble
@@ -454,7 +440,7 @@ from massive API responses to broken configuration files. It’s the last JSON t
 - [x] **AJS Chip** — JSON spotted in Run/Debug consoles, Logcat, code strings and the debugger; one click opens it
 - [x] **Smarter Diff** — ignore key & array order; load sides from a file or URL
 - [x] **Open in Web** — open the current tool in the web app (page only, never your data)
-- [x] **Seat licences** — 1 seat, 3 seats or Lifetime; each install uses a seat, freed when you remove the key
+- [x] **Seat licences** — 1 seat, 4 seats or Lifetime; each install uses a seat, freed when you remove the key
 
 ## Installation
 
@@ -509,7 +495,39 @@ Every donation, no matter the size, makes a difference and is deeply appreciated
 
 ## Changelog
 
+### Version 2027.1.1
+
+- Removed: AI repair. Repair now always runs on your computer, and works offline
+- Bug fixes
+
+### Version 2027.1.0
+
+- Large files use less memory: branches you close in the tree give theirs back when it is needed, and open again on a click
+- Long lists go on: "Show the next 10,000" replaces the end at 10,000 rows, without reading from the start
+- `ajs open orders.json --view graph` in a terminal shows the file here. The link it uses carries a one-time code, never the file's name
+- Fixed long numbers: JMESPath now tells ids of 17 digits and more apart, jq says so when it can't, and decimals with many digits are no longer rounded
+- Fixed conversions: XML is always one valid document, Properties keep empty lists and objects, TOML says when it leaves out a null, and a schema fits all items of a list, not only the first
+- Fixed: a view chosen by an AI assistant, such as a graph, now opens in the new document instead of changing the one before it
+
+### Version 2027.0.2
+
+- Smart next step: the chip that suits your JSON is highlighted, such as a table for a list or a graph for nested data. Worked out on your computer; it learns from what you click
+- AI assistants (MCP): new tools to format and repair, convert (YAML, XML, CSV, TOML, properties) and turn code into JSON; `json_studio_open` can show JSON straight away as a graph, table, tree or schema
+- Changed: AI assistant tools now share one daily free allowance instead of using each feature's own. Opening JSON, reading your tab and inspecting a file stay free; Pro has no limit
+- New app: `ajs`, the same JSON tools in your terminal and for Claude Code, Codex and Gemini CLI, with no IDE open: advancedjsonstudio.com/cli
+- A skill for Claude Code, Codex and Gemini CLI: one instruction file that tells them when to use the JSON tools. The plugin offers it now and then until you add it or say no; it is also in the Tools menu
+- 4 seats instead of 3 in the larger plan and in Lifetime, at the same price
+- Better tips of the day: 10 instead of 32, only the most useful tools, such as large files, AI assistants (MCP) and the API client
+- Small news from us shows as one slim line you can close for good, instead of a balloon; its button can open the tool it is about
+- Links that open a tool: `jetbrains://idea/json-studio/open?tool=large-file` (through JetBrains Toolbox). A link can only open a tool; it never carries your data
+- Fixed: the folder button opens large files in the large-file viewer instead of doing nothing
+- Fixed: Unflatten rebuilds lists, and Flatten keeps empty objects and lists
+- Fixed: errors when opening GraphQL or Compare from the tool list
+
 ### Version 2027.0.1
+
+- Needs IDE 2025.2 or newer; on older IDEs, version 2026.1.10 keeps working
+- Ready for IntelliJ IDEA 2026.3
 
 **A New Look (switch back any time)**
 
@@ -595,7 +613,7 @@ Every donation, no matter the size, makes a difference and is deeply appreciated
 
 **Polar Direct Purchase**
 
-- Pro licence now available via **Polar** as a cheaper alternative to the JetBrains Marketplace
+- Pro licence now available via **Polar**, next to the JetBrains Marketplace
 - Buy link and licence key activation accessible from the **Licence tab** in the Settings dialog
 
 ### Version 2026.1.7
@@ -826,19 +844,16 @@ A massive update packed with new tools for power users.
 
 ### Version 1.9.3
 
-1. Improved the Analytics by adding session
-2. Improved dart code generation
-3. Tracking JSON when repair failed(This will be removed in next versions)
+1. Improved dart code generation
 
 ### Version 1.9.2
 
-1. Improved the Analytics
-2. Bug fixes
-3. Added the code generation button on main parser
+1. Bug fixes
+2. Added the code generation button on main parser
 
 ### Version 1.9.1
 
-1. Implemented Analytics
+1. Improvements
 
 ### Version 1.9.0
 
